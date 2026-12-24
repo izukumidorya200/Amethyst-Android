@@ -74,7 +74,7 @@ jobs:
           gradle-version: "9.6.1"
 
       - name: Run scripts
-      run: |
+        run: |
           ./scripts/languagelist_updater.sh
           mkdir out
 
